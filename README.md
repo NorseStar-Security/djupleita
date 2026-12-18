@@ -323,7 +323,7 @@ The code is split into `packages/*`; `packages/dsh-plugin` composes their lifeti
 
 ## Authors and course
 
-Djupleita was named by Pedram Amini and Adrian Wood for **SEC590: Autonomous Penetration Testing: Build, Validate, and Supervise**. The project lives under [NorseStar Security](https://github.com/NorseStar-Security). [Course information](https://sec590.norsestarsecurity.com/). The preserved course audit implementation is credited in [its source note](course/audit-stream/UPSTREAM.md).
+Djupleita was named by Pedram Amini and Adrian Wood for **SEC590: Autonomous Penetration Testing: Build, Supervise, and Counter**. The project lives under [NorseStar Security](https://github.com/NorseStar-Security). [Course information](https://sec590.norsestarsecurity.com/). The preserved course audit implementation is credited in [its source note](course/audit-stream/UPSTREAM.md).
 
 ## Downloads
 
